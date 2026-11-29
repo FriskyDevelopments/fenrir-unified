@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "jetbrains": {
+      "command": "jetbrains-mcp",
+      "args": [
+        "--project",
+        "."
+      ]
+    },
+    "git": {
+      "command": "mcp-server-git",
+      "args": [
+        "--repository",
+        "."
+      ]
+    },
+    "cloudflare-docs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cloudflare/mcp-server-cloudflare",
+        "--docs-only"
+      ]
+    }
+  }
+}
